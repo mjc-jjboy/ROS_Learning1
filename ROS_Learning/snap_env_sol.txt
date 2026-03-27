@@ -1,0 +1,6 @@
+unset GTK_PATH
+unset GTK_EXE_PREFIX
+unset GTK_IM_MODULE_FILE
+unset GIO_MODULE_DIR
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash

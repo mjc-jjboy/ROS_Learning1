@@ -1,0 +1,8 @@
+builtin_interfaces/Time timestamp
+string host_name
+float32 cpu_usage
+float32 memory_usage
+float32 memory_total
+float32 memory_available
+float32 net_sent
+float32 net_received

@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.8) 
+
+project(t1)
+add_executable(c_node c_node.cpp)
+
+# Find the rclcpp package and include its directories and libraries
+find_package(rclcpp REQUIRED)
+# Include the rclcpp headers and link against the rclcpp libraries
+target_include_directories(c_node PUBLIC ${rclcpp_INCLUDE_DIRS})
+# Link the rclcpp libraries to the c_node executable
+target_link_libraries(c_node ${rclcpp_LIBRARIES})
